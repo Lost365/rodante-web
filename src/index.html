@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--@head-meta-->
+  <title>Alquiler de backline en Medellín | Backline Rodante</title>
+  <meta name="description" content="Backline en Medellín para shows, festivales y giras en todo Colombia. Equipo propio, revisado y marcado con nuestro logo.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:title" content="Alquiler de backline en Medellín | Backline Rodante">
+  <meta property="og:description" content="Backline en Medellín para shows, festivales y giras en todo Colombia. Equipo propio, revisado y marcado con nuestro logo.">
+  <meta property="og:image" content="/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/logo/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <!--@json-ld-->
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand-mark" href="/#inicio">
+        <img src="/assets/logo/favicon.svg" alt="Backline Rodante logo" class="logo"/>
+        <span class="sr-only"> — ir al inicio</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navegación principal">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="#soundcheck">Equipo</a></li>
+          <li><a class="site-nav__link" href="#show">Show</a></li>
+          <li><a class="site-nav__link" href="#doors">Nosotros</a></li>
+          <li><a class="site-nav__link" href="#load-out">Contacto</a></li>
+          <li><a class="site-nav__link" href="#preguntas">Preguntas</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn--ghost btn--compact header-actions__motion" type="button" data-motion-toggle data-js-only aria-pressed="false">
+          Pausar animaciones
+        </button>
+        <a class="btn btn--primary btn--compact header-actions__cta" href="/rider/">Armar mi rider</a>
+        <button class="menu-toggle mono" type="button" data-menu-open data-js-only aria-controls="menu-movil" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+          <span>Menú</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <dialog id="menu-movil" class="mobile-menu" aria-label="Menú de navegación">
+    <div class="mobile-menu__head">
+      <span class="mono">BACKLINE RODANTE · MENÚ</span>
+      <button class="btn btn--ghost btn--compact" type="button" data-menu-close>Cerrar</button>
+    </div>
+    <ul class="mobile-menu__links">
+      <li><a href="#servicios">02 · Servicios</a></li>
+      <li><a href="#soundcheck">03 · Equipo</a></li>
+      <li><a href="#doors">04 · Nosotros</a></li>
+      <li><a href="#show">05 · Show</a></li>
+      <li><a href="#rider">06 · Rider</a></li>
+      <li><a href="#preguntas">07 · Preguntas</a></li>
+      <li><a href="#load-out">07 · Contacto</a></li>
+    </ul>
+    <div class="mobile-menu__foot">
+      <button class="btn btn--ghost" type="button" data-motion-toggle aria-pressed="false">Pausar animaciones</button>
+      <a class="btn btn--primary" href="/rider/">Armar mi rider</a>
+    </div>
+  </dialog>
+
+  <aside class="signal-rail" aria-label="Progreso de los siete actos">
+    <div class="signal-rail__bar" aria-hidden="true"></div>
+    <div class="signal-rail__nodes">
+      <svg class="signal-rail__svg" viewBox="0 0 4 272" preserveAspectRatio="none" aria-hidden="true">
+        <line x1="2" y1="0" x2="2" y2="272" stroke="#2A2A2A" stroke-width="2"/>
+        <line class="signal-rail__line" x1="2" y1="0" x2="2" y2="272" stroke="#E7EC17" stroke-width="2" stroke-dasharray="272" stroke-dashoffset="272"/>
+      </svg>
+      <a class="signal-rail__node" href="#inicio" aria-label="Acto 1: Load-in" aria-current="true"><span class="signal-rail__dot"></span></a>
+      <a class="signal-rail__node" href="#servicios" aria-label="Acto 2: Line check"><span class="signal-rail__dot"></span></a>
+      <a class="signal-rail__node" href="#soundcheck" aria-label="Acto 3: Soundcheck"><span class="signal-rail__dot"></span></a>
+      <a class="signal-rail__node" href="#doors" aria-label="Acto 4: Doors"><span class="signal-rail__dot"></span></a>
+      <a class="signal-rail__node" href="#show" aria-label="Acto 5: Show"><span class="signal-rail__dot"></span></a>
+      <a class="signal-rail__node" href="#rider" aria-label="Acto 6: Rider"><span class="signal-rail__dot"></span></a>
+      <a class="signal-rail__node" href="#load-out" aria-label="Acto 7: Load-out"><span class="signal-rail__dot"></span></a>
+    </div>
+  </aside>
+
+  <main id="contenido">
+    <!-- ACTO 01 · LOAD-IN -->
+    <section id="inicio" class="act-section act-section--hero is-inview" data-act="01">
+      <div class="hero-ambient" aria-hidden="true">
+        <canvas class="hero-led" id="hero-led-canvas"></canvas>
+        <div class="beam beam--violet"></div>
+        <div class="beam beam--blue"></div>
+      </div>
+
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <div class="act-head__bar">
+            <span class="act-tag mono">ACTO 01 / 07 · LOAD-IN</span>
+            <span class="vu-meter" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+          </div>
+          <p class="mono hero-meta-strip">
+            <span class="vinyl-disc" aria-hidden="true"></span>
+            <span>Medellín · Desde 2015 · Todo Colombia</span>
+          </p>
+          <h1 class="gaffer-reveal">Backline Rodante</h1>
+          <p class="hero-subtitle">Backline en Medellín para shows, festivales y giras en todo Colombia. Equipo propio, revisado y marcado con nuestro logo.</p>
+          <p class="text-muted"><em>Backline</em> es el conjunto de baterías, amplificadores, teclados y percusión que la banda necesita en escena. Llegamos, montamos y dejamos todo listo para que la banda toque.</p>
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="/rider/">
+              <span>Armar mi rider</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </a>
+            <!--@whatsapp-cta-->
+          </div>
+          <p class="hero-support-line">Desde 2015, equipo propio, revisado y marcado con nuestro logo, listo para sonar en todo Colombia.</p>
+        </div>
+
+        <div class="hero-media">
+          <!--@portada-foto-->
+        </div>
+      </div>
+    </section>
+
+    <!-- ACTO 02 · LINE CHECK -->
+    <section id="servicios" class="act-section act-section--deferred" data-act="02">
+      <div class="container">
+        <header class="act-head">
+          <div class="act-head__bar">
+            <span class="act-tag mono">ACTO 02 / 07 · LINE CHECK</span>
+            <span class="vu-meter" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+          </div>
+          <h2 class="gaffer-reveal">SERVICIOS DE ESCENARIO</h2>
+          <p class="act-head__lead">Cinco servicios, un solo objetivo: que el escenario suene como lo pide tu rider. (<em>Line check</em> es la prueba de conexión línea por línea antes del ensayo.)</p>
+        </header>
+
+        <!--@servicios-->
+      </div>
+    </section>
+
+    <!-- ACTO 03 · SOUNDCHECK -->
+    <section id="soundcheck" class="act-section act-section--deferred" data-act="03">
+      <div class="container">
+        <header class="act-head">
+          <div class="act-head__bar">
+            <span class="act-tag mono">ACTO 03 / 07 · SOUNDCHECK</span>
+            <span class="vu-meter" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+          </div>
+          <h2 class="gaffer-reveal">EQUIPO PROPIO Y TRAYECTORIA</h2>
+          <p class="act-head__lead">Equipo propio, revisado y marcado con nuestro logo. (<em>Soundcheck</em> es la prueba de sonido con los instrumentos en tarima.)</p>
+        </header>
+
+        <div class="soundcheck-grid">
+          <div class="hud-box" data-reveal="1">
+            <div class="gaffer-stripe" aria-hidden="true"></div>
+            <blockquote class="historia-quote">
+              “Desde 2015, equipo propio, revisado y marcado con nuestro logo, listo para sonar en todo Colombia.”
+            </blockquote>
+            <!--@historia-oficial-->
+            <p class="text-muted mono mt-md">SELLO VISIBLE EN BOMBOS DE BATERÍAS, TECLADOS Y RACKS · EL ESCENARIO QUE TE ESPERA</p>
+            <div class="hero-actions mt-lg">
+              <a class="btn btn--primary" href="/rider/">Armar mi rider</a>
+            </div>
+          </div>
+
+          <div class="soundcheck-gallery" data-reveal="2">
+            <!--@soundcheck-galeria-->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACTO 04 · DOORS -->
+    <section id="doors" class="act-section act-section--deferred" data-act="04">
+      <div class="container">
+        <header class="act-head">
+          <div class="act-head__bar">
+            <span class="act-tag mono">ACTO 04 / 07 · DOORS</span>
+            <span class="vu-meter" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+          </div>
+          <h2 class="gaffer-reveal">CONFIANZA EN TARIMA</h2>
+          <p class="act-head__lead">Antes de abrir puertas, conoce a quién le confías el escenario.</p>
+        </header>
+
+        <div class="doors-grid">
+          <!--@video-acto4-->
+          <div data-reveal="2">
+            <p class="doors-lema">“Contamos con un equipo de trabajo que da siempre lo mejor para que tus eventos sean impecables.”</p>
+            <div class="doors-facts">
+              <p><strong class="mono">RAZÓN SOCIAL:</strong> Backline Rodante S.A.S. · NIT 901.565.325-1</p>
+              <p><strong class="mono">SEDE OPERATIVA:</strong> Carrera 89 #43-25, Medellín, Antioquia</p>
+              <p><strong class="mono">HORARIO BODEGA:</strong> lunes a viernes, 7:00 a. m. a 6:00 p. m.</p>
+              <p><strong class="mono">OPERACIÓN EVENTOS:</strong> 24 horas, 7 días a la semana, según cronograma de producción (load-in, soundcheck y show).</p>
+              <p class="text-muted">Backline que rueda hasta tu show.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACTO 05 · SHOW -->
+    <section id="show" class="act-section act-section--deferred" data-act="05">
+      <div class="container">
+        <header class="act-head">
+          <div class="act-head__bar">
+            <span class="act-tag mono">ACTO 05 / 07 · SHOW</span>
+            <span class="vu-meter" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+          </div>
+          <h2 class="gaffer-reveal">EN ESCENA</h2>
+          <p class="act-head__lead">Así se ve nuestro trabajo en escena.</p>
+        </header>
+
+        <!--@show-galeria-->
+      </div>
+
+      <dialog id="visor-galeria" class="lightbox" aria-labelledby="visor-titulo">
+        <div class="lightbox__bar">
+          <h3 id="visor-titulo" class="mono">VISTA AMPLIADA · ARCHIVO DE ESCENA</h3>
+          <button class="btn btn--ghost btn--compact" type="button" data-lightbox-close>Cerrar (Esc)</button>
+        </div>
+        <div class="lightbox__stage" id="visor-stage"></div>
+        <div class="lightbox__controls">
+          <p id="visor-pie" class="text-muted"></p>
+          <div class="header-actions">
+            <button class="btn btn--ghost btn--compact" type="button" data-lightbox-prev>Anterior</button>
+            <button class="btn btn--ghost btn--compact" type="button" data-lightbox-next>Siguiente</button>
+          </div>
+        </div>
+      </dialog>
+    </section>
+
+    <!-- ACTO 06 · RIDER -->
+    <section id="rider" class="act-section act-section--deferred" data-act="06">
+      <div class="container">
+        <header class="act-head">
+          <div class="act-head__bar">
+            <span class="act-tag mono">ACTO 06 / 07 · RIDER</span>
+            <span class="vu-meter" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+          </div>
+          <h2 class="gaffer-reveal">RIDER BUILDER</h2>
+          <p class="act-head__lead">Cuéntanos qué toca tu banda y armamos el escenario. (Un <em>rider</em> técnico es la lista de equipos que exige un artista para tocar.)</p>
+        </header>
+
+        <div class="hud-box rider-preview-card" data-reveal="1">
+          <ol class="rider-steps">
+            <li class="rider-step-box">
+              <span class="mono text-muted">PASO 01</span>
+              <h3>Elige tus equipos</h3>
+              <p class="text-muted">Parte de una plantilla o arma tu lista genérica por instrumento y cantidad.</p>
+            </li>
+            <li class="rider-step-box">
+              <span class="mono text-muted">PASO 02</span>
+              <h3>Cuéntanos fecha y lugar</h3>
+              <p class="text-muted">Indica ciudad, recinto, fecha y si necesitas solo montaje o también técnicos en sitio.</p>
+            </li>
+            <li class="rider-step-box">
+              <span class="mono text-muted">PASO 03</span>
+              <h3>Envía por WhatsApp</h3>
+              <p class="text-muted">Genera la solicitud lista, revisa el mapa esquemático del escenario y confirma disponibilidad.</p>
+            </li>
+          </ol>
+
+          <div class="rider-preview-split">
+            <div class="stack-sm">
+              <h3>Empieza con una plantilla</h3>
+              <p class="text-muted">Cada ítem entra como <strong>Sujeto a confirmación</strong>; nuestro equipo valida disponibilidad en hoja de producción.</p>
+              <div class="hero-actions">
+                <a class="btn btn--primary" href="/rider/">
+                  <span>Armar mi rider</span>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+                </a>
+              </div>
+            </div>
+
+            <div class="rider-stage-preview">
+              <p class="mono text-muted mb-sm">VISTA PREVIA · PLANO DE ESCENARIO (STAGE PLOT)</p>
+              <svg class="stageplot-svg" id="preview-stageplot" viewBox="0 0 480 260" role="img" aria-labelledby="prev-sp-title prev-sp-desc">
+                <title id="prev-sp-title">Vista previa del plano de escenario en cinco zonas</title>
+                <desc id="prev-sp-desc">Zonas de batería, bajo, guitarras, teclados y percusión que se activan al armar el rider.</desc>
+                <rect x="8" y="8" width="464" height="244" fill="none" stroke="#2A2A2A" stroke-width="1"/>
+                <text x="240" y="242" text-anchor="middle" class="stageplot-label">FRENTE DE TARIMA · PÚBLICO</text>
+                <g class="stageplot-zone-group is-active" data-zone="bateria"><rect class="stageplot-zone is-active" x="175" y="24" width="130" height="72"/><text x="240" y="64" text-anchor="middle" class="stageplot-label">BATERÍA</text></g>
+                <g class="stageplot-zone-group is-active" data-zone="bajo"><rect class="stageplot-zone is-active" x="28" y="34" width="118" height="76"/><text x="87" y="76" text-anchor="middle" class="stageplot-label">BAJO</text></g>
+                <g class="stageplot-zone-group" data-zone="percusion"><rect class="stageplot-zone" x="334" y="34" width="118" height="76"/><text x="393" y="76" text-anchor="middle" class="stageplot-label">PERCUSIÓN</text></g>
+                <g class="stageplot-zone-group is-active" data-zone="guitarras"><rect class="stageplot-zone is-active" x="28" y="132" width="190" height="76"/><text x="123" y="174" text-anchor="middle" class="stageplot-label">GUITARRAS</text></g>
+                <g class="stageplot-zone-group" data-zone="teclados"><rect class="stageplot-zone" x="262" y="132" width="190" height="76"/><text x="357" y="174" text-anchor="middle" class="stageplot-label">TECLADOS</text></g>
+              </svg>
+            </div>
+          </div>
+
+          <!--@plantillas-preview-->
+        </div>
+      </div>
+    </section>
+
+    <!-- ACTO 07 · LOAD-OUT -->
+    <section id="load-out" class="act-section act-section--deferred" data-act="07">
+      <div class="container loadout-grid">
+        <div>
+          <header class="act-head">
+            <div class="act-head__bar">
+              <span class="act-tag mono">ACTO 07 / 07 · LOAD-OUT</span>
+              <span class="vu-meter" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+            </div>
+            <h2 class="gaffer-reveal">PREGUNTAS Y CONTACTO</h2>
+            <p class="act-head__lead">¿Dudas? Escríbenos por donde prefieras.</p>
+          </header>
+
+          <div id="preguntas" data-reveal="1">
+            <h3 class="mb-md">Preguntas frecuentes</h3>
+            <!--@faq-->
+          </div>
+        </div>
+
+        <div data-reveal="2">
+          <h3>Canales directos</h3>
+          <!--@contacto-->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="mobile-dock" aria-label="Acciones rápidas">
+    <!--@whatsapp-dock-->
+    <a class="btn btn--primary btn--compact" href="/rider/">Armar mi rider</a>
+  </div>
+
+  <!--@footer-->
+  <!--@dev-banner-->
+
+  <script type="module" src="/assets/js/main.js"></script>
+</body>
+</html>

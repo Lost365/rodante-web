@@ -1,0 +1,89 @@
+/* ==========================================================================
+   Hoja de impresión limpia para guardar el Rider como PDF (@media print)
+   ========================================================================== */
+
+@media print {
+  *,
+  *::before,
+  *::after {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    box-shadow: none !important;
+    animation: none !important;
+    transition: none !important;
+  }
+
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    font-size: 11pt;
+    line-height: 1.4;
+    padding: 0;
+  }
+
+  .site-header,
+  .site-footer,
+  .mobile-dock,
+  .signal-rail,
+  .no-print,
+  .hero-ambient,
+  .toast,
+  .dev-banner {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .rider-page {
+    padding-top: 0 !important;
+  }
+
+  .print-header {
+    display: flex !important;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 2px solid #000000;
+    padding-bottom: 12pt;
+    margin-bottom: 16pt;
+  }
+
+  .print-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12pt 0;
+  }
+
+  .print-table th,
+  .print-table td {
+    border: 1px solid #000000;
+    padding: 6pt 8pt;
+    text-align: left;
+  }
+
+  .stageplot-svg {
+    border: 1px solid #000000 !important;
+  }
+
+  .stageplot-zone {
+    fill: #FFFFFF !important;
+    stroke: #000000 !important;
+  }
+
+  .stageplot-zone.is-active {
+    fill: #E5E5E5 !important;
+    stroke-width: 2.5 !important;
+  }
+
+  .stageplot-label {
+    fill: #000000 !important;
+  }
+
+  .print-footer {
+    margin-top: 20pt;
+    padding-top: 10pt;
+    border-top: 1px solid #000000;
+    font-size: 9pt;
+  }
+}

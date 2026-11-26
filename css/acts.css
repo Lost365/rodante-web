@@ -1,0 +1,665 @@
+/* ==========================================================================
+   Diseño específico de los siete actos, Rider Builder, Privacidad y 404
+   ========================================================================== */
+
+/* ACTO 01 · LOAD-IN (Portada) */
+.hero-ambient {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.hero-led {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.55;
+}
+
+.beam {
+  position: absolute;
+  inset: -25% -10% auto;
+  height: 120%;
+  pointer-events: none;
+  mix-blend-mode: screen;
+  opacity: 0.14;
+}
+
+.beam--violet {
+  background: radial-gradient(ellipse 46% 58% at 72% 24%, var(--luz-violeta), transparent 72%);
+}
+
+.beam--blue {
+  background: radial-gradient(ellipse 42% 54% at 24% 72%, var(--luz-azul), transparent 72%);
+}
+
+.hero-layout {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  gap: clamp(2rem, 4vw, 3.5rem);
+  align-items: center;
+}
+
+.hero-copy {
+  display: grid;
+  gap: 0.875rem;
+  align-content: start;
+}
+
+.hero-meta-strip {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 0.625rem;
+  color: var(--lima);
+  font-size: clamp(0.6875rem, 2.6vw, 0.8125rem);
+}
+
+.hero-subtitle {
+  font-size: clamp(1.0625rem, 1.5vw, 1.25rem);
+  color: var(--blanco);
+  max-width: 54ch;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.875rem;
+  margin-top: 0.5rem;
+}
+
+.hero-support-line {
+  padding-top: 1rem;
+  border-top: 1px solid var(--linea);
+  color: var(--gris);
+  font-size: 0.9375rem;
+}
+
+.hero-media {
+  display: flex;
+  justify-content: center;
+}
+
+.hero-media .photo-frame {
+  max-width: min(100%, 460px);
+}
+
+@media (min-width: 960px) {
+  .hero-layout {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  }
+}
+
+/* ACTO 02 · LINE CHECK (Servicios) */
+.services-layout {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.services-list {
+  display: grid;
+  gap: 0.875rem;
+}
+
+.service-card {
+  display: grid;
+  gap: 0.625rem;
+  padding: 1.25rem 1.5rem;
+  border: 1px solid var(--linea);
+  background-color: var(--superficie);
+  transition: border-color var(--t-micro) var(--ease-out), background-color var(--t-micro) var(--ease-out);
+}
+
+.service-card[aria-current="true"],
+.service-card:hover {
+  border-color: var(--lima);
+  background-color: var(--superficie-elevada);
+}
+
+.service-card__top {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+}
+
+.service-card__num {
+  font-family: var(--font-mono);
+  font-size: 1.5rem;
+  color: var(--lima);
+  flex-shrink: 0;
+}
+
+.service-card__title {
+  font-size: clamp(1.35rem, 2.2vw, 1.75rem);
+}
+
+.service-card__desc {
+  color: var(--gris);
+}
+
+.service-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.25rem;
+}
+
+.service-panel {
+  display: none;
+}
+
+@media (min-width: 960px) {
+  .services-layout--enhanced {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    align-items: start;
+  }
+
+  .services-layout--enhanced .service-panel {
+    display: grid;
+    gap: 1.25rem;
+    position: sticky;
+    top: calc(var(--header-h) + 2rem);
+  }
+
+  .services-layout--enhanced .service-card__toggle {
+    cursor: pointer;
+  }
+}
+
+.conditions-strip {
+  margin-top: 2rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--lima);
+  background-color: rgba(231, 236, 23, 0.06);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.coverage-grid {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .coverage-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* ACTO 03 · SOUNDCHECK (Historia oficial + equipo marcado) */
+.soundcheck-grid {
+  display: grid;
+  gap: clamp(1.5rem, 4vw, 3rem);
+  align-items: start;
+}
+
+.historia-oficial {
+  display: grid;
+  gap: 1rem;
+  color: var(--blanco);
+}
+
+.historia-quote {
+  margin: 1.5rem 0;
+  padding: 1rem 1.25rem;
+  border-left: 3px solid var(--lima);
+  background-color: var(--superficie);
+  font-family: var(--font-display);
+  font-size: clamp(1.375rem, 2.8vw, 2rem);
+  line-height: 1.15;
+  text-transform: uppercase;
+}
+
+.soundcheck-gallery {
+  display: grid;
+  gap: 1.5rem;
+}
+
+@media (min-width: 960px) {
+  .soundcheck-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+}
+
+/* ACTO 04 · DOORS (Video vertical 360x640 + lema) */
+.doors-grid {
+  display: grid;
+  gap: clamp(1.5rem, 4vw, 3rem);
+  align-items: center;
+}
+
+.video-shell {
+  width: min(100%, 360px);
+  margin-inline: auto;
+}
+
+.video-player-wrap {
+  position: relative;
+  background-color: var(--negro);
+}
+
+.video-player-wrap video {
+  display: block;
+  width: 100%;
+  max-width: 360px;
+  height: auto;
+  aspect-ratio: 9 / 16;
+  background-color: var(--negro);
+}
+
+.video-play-btn {
+  margin-top: 0.75rem;
+  width: 100%;
+}
+
+.doors-lema {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4.2vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1;
+  text-transform: uppercase;
+  color: var(--blanco);
+}
+
+.doors-facts {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--linea);
+  color: var(--gris);
+}
+
+@media (min-width: 860px) {
+  .doors-grid {
+    grid-template-columns: 360px minmax(0, 1fr);
+  }
+}
+
+/* ACTO 05 · SHOW (Galería adaptable 1, 2-3 o 4+ fotos + visor <dialog>) */
+.show-gallery {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.show-gallery[data-count="1"] {
+  justify-items: center;
+}
+
+.show-gallery[data-count="1"] .show-item {
+  display: grid;
+  gap: 1.5rem;
+  align-items: center;
+  width: min(100%, 1080px);
+}
+
+@media (min-width: 860px) {
+  .show-gallery[data-count="1"] .show-item {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+}
+
+.show-gallery[data-count="2"],
+.show-gallery[data-count="3"] {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  align-items: start;
+}
+
+.show-gallery[data-carousel="true"] {
+  display: flex;
+  gap: 1.25rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 1rem;
+}
+
+.show-gallery[data-carousel="true"] > * {
+  flex: 0 0 min(86vw, 440px);
+  scroll-snap-align: start;
+}
+
+.show-item {
+  display: grid;
+  gap: 1rem;
+  align-content: start;
+}
+
+.show-item .photo-frame {
+  width: 100%;
+}
+
+.show-item .photo-frame__img {
+  width: 100%;
+  object-fit: cover;
+}
+
+.photo-zoom-btn {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+  text-align: left;
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 400;
+  width: min(94vw, 1020px);
+  max-height: 92vh;
+  margin: auto;
+  padding: 1.25rem;
+  border: 1px solid var(--lima);
+  background-color: var(--negro);
+  color: var(--blanco);
+}
+
+.lightbox::backdrop {
+  background: rgba(0, 0, 0, 0.88);
+}
+
+.lightbox__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.lightbox__stage {
+  display: grid;
+  place-items: center;
+  background: var(--superficie);
+  border: 1px solid var(--linea);
+  padding: 1rem;
+}
+
+.lightbox__img {
+  max-height: 68vh;
+  width: auto;
+  max-width: 100%;
+}
+
+.lightbox__controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+/* ACTO 06 · RIDER (Tarjeta resumen + vista previa stage plot + plantillas) */
+.rider-preview-card {
+  display: grid;
+  gap: 2rem;
+}
+
+.rider-preview-split {
+  display: grid;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+@media (min-width: 900px) {
+  .rider-preview-split {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 440px);
+  }
+}
+
+.rider-steps {
+  display: grid;
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+@media (min-width: 768px) {
+  .rider-steps {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.rider-step-box {
+  padding: 1.25rem;
+  border: 1px solid var(--linea);
+  background-color: var(--negro);
+  display: grid;
+  gap: 0.5rem;
+}
+
+.rider-templates-grid {
+  display: grid;
+  gap: 0.875rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+}
+
+.template-card {
+  display: grid;
+  gap: 0.5rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--linea);
+  background-color: var(--negro);
+  text-decoration: none;
+  text-align: left;
+  cursor: pointer;
+  color: var(--blanco);
+  transition: border-color var(--t-micro) var(--ease-out);
+}
+
+.template-card:hover {
+  border-color: var(--lima);
+  color: var(--blanco);
+}
+
+/* Stage plot SVG */
+.stageplot-svg {
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  border: 1px solid var(--linea);
+  background-color: var(--negro);
+}
+
+.stageplot-zone {
+  fill: var(--superficie);
+  stroke: var(--linea);
+  stroke-width: 1.5;
+  transition: fill var(--t-reveal) var(--ease-out), stroke var(--t-reveal) var(--ease-out);
+}
+
+.stageplot-zone.is-active {
+  fill: rgba(231, 236, 23, 0.16);
+  stroke: var(--lima);
+  stroke-width: 2;
+}
+
+.stageplot-label {
+  fill: var(--gris);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+}
+
+.stageplot-zone-group.is-active .stageplot-label {
+  fill: var(--lima);
+}
+
+/* ACTO 07 · LOAD-OUT (FAQ + Contacto) */
+.loadout-grid {
+  display: grid;
+  gap: clamp(2rem, 4vw, 3.5rem);
+}
+
+.contact-grid {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.contact-card {
+  display: grid;
+  gap: 0.4rem;
+  padding: 1.25rem;
+  border: 1px solid var(--linea);
+  background-color: var(--superficie);
+}
+
+@media (min-width: 768px) {
+  .contact-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* PÁGINA /rider/ (Rider Builder completo) */
+.rider-page {
+  padding-top: calc(var(--header-h) + 2rem);
+  padding-bottom: 7rem;
+}
+
+.rider-progress {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+  margin: 1.5rem 0 2rem;
+}
+
+@media (min-width: 640px) {
+  .rider-progress {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.rider-progress__step {
+  padding: 0.625rem 0.75rem;
+  border: 1px solid var(--linea);
+  background-color: var(--superficie);
+  color: var(--gris);
+}
+
+.rider-progress__step.is-active,
+.rider-progress__step.is-done {
+  border-color: var(--lima);
+  color: var(--lima);
+}
+
+.rider-workspace {
+  display: grid;
+  gap: 2rem;
+  align-items: start;
+}
+
+.rider-workspace > *,
+.rider-form-grid > *,
+.hud-box,
+.field {
+  min-width: 0;
+}
+
+@media (min-width: 1024px) {
+  .rider-workspace {
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.95fr);
+  }
+
+  .rider-summary-panel {
+    position: sticky;
+    top: calc(var(--header-h) + 1.5rem);
+  }
+}
+
+.catalog-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.catalog-grid {
+  display: grid;
+  gap: 0.875rem;
+}
+
+.catalog-item {
+  display: grid;
+  gap: 0.75rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--linea);
+  background-color: var(--superficie);
+}
+
+.catalog-item__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.rider-form-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .rider-form-grid--2 {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.error-summary {
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--alerta);
+  background-color: rgba(255, 90, 78, 0.1);
+  color: var(--blanco);
+  margin-bottom: 1.25rem;
+}
+
+.rider-selected-list {
+  display: grid;
+  gap: 0.75rem;
+  list-style: none;
+  margin: 1rem 0;
+  padding: 0;
+}
+
+.rider-selected-row {
+  display: grid;
+  gap: 0.5rem;
+  padding: 0.875rem;
+  border: 1px solid var(--linea);
+  background-color: var(--negro);
+}
+
+.rider-selected-row__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.print-only {
+  display: none;
+}
+
+/* Página legal y 404 */
+.doc-page {
+  padding-top: calc(var(--header-h) + 3rem);
+  padding-bottom: 6rem;
+}
+
+.doc-page__stack {
+  display: grid;
+  gap: 1.5rem;
+  max-width: 72ch;
+}

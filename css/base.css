@@ -1,0 +1,190 @@
+/* ==========================================================================
+   Base semántica, reseteo mínimo, tipografía y accesibilidad
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--negro);
+  color: var(--blanco);
+  font-size: 100%;
+  scroll-padding-top: calc(var(--header-h) + 1.5rem);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--negro);
+  color: var(--blanco);
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  font-weight: 400;
+  line-height: 1.5;
+  overflow-x: clip;
+}
+
+img,
+picture,
+svg,
+video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+a {
+  color: var(--lima);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  color: var(--blanco);
+}
+
+:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+
+/* Enlace de salto accesible */
+.skip-link {
+  position: fixed;
+  top: -100%;
+  left: 1rem;
+  z-index: 9999;
+  background-color: var(--lima);
+  color: var(--negro);
+  padding: 0.75rem 1.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* Jerarquía tipográfica */
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+  color: var(--blanco);
+}
+
+h1 {
+  font-size: var(--text-h1);
+  line-height: 0.92;
+}
+
+h2 {
+  font-size: var(--text-h2);
+  line-height: 0.96;
+}
+
+h3 {
+  font-size: var(--text-h3);
+  font-weight: 600;
+  line-height: 1.05;
+}
+
+p {
+  margin: 0 0 1rem;
+  max-width: 66ch;
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-size: var(--text-mono);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.text-muted {
+  color: var(--gris);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Modo alto contraste y colores forzados (WCAG 2.2 AA) */
+@media (prefers-contrast: more) {
+  :root {
+    --gris: #D4D4D4;
+    --linea: #666666;
+  }
+}
+
+@media (forced-colors: active) {
+  .btn,
+  .card,
+  .frame,
+  .act-panel {
+    border: 1px solid ButtonText;
+    forced-color-adjust: auto;
+  }
+
+  .btn--primary {
+    background: Highlight;
+    color: HighlightText;
+  }
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html:not(.js-ready) [data-js-only] {
+  display: none !important;
+}
+
+.mt-xs { margin-top: 0.5rem; }
+.mt-sm { margin-top: 1rem; }
+.mt-md { margin-top: 1.25rem; }
+.mt-lg { margin-top: 1.5rem; }
+.mb-sm { margin-bottom: 0.5rem; }
+.mb-md { margin-bottom: 1rem; }
+.w-fit { width: fit-content; }
+.col-full { grid-column: 1 / -1; }
+.stack-sm { display: grid; gap: 0.75rem; }
+.stack-lg { display: grid; gap: 2rem; }
+.row-between { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; }
+.h2-compact { font-size: 2rem; margin: 0.4rem 0 1rem; }
+.text-lima { color: var(--lima); }
+

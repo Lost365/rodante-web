@@ -1,0 +1,119 @@
+{
+  "categorias": [
+    {
+      "id": "baterias",
+      "nombre": "Baterías",
+      "zona": "bateria",
+      "items": [
+        { "id": "bat-kit-5", "nombre": "Kit de batería completo (5 piezas, herrajes y sillín)", "zona": "bateria" },
+        { "id": "bat-kit-4", "nombre": "Kit de batería compacto (4 piezas, herrajes y sillín)", "zona": "bateria" },
+        { "id": "bat-platillos", "nombre": "Set de platillos profesionales (hi-hat, crash, ride)", "zona": "bateria" },
+        { "id": "bat-redoblante", "nombre": "Redoblante adicional con atril", "zona": "bateria" },
+        { "id": "bat-doble-pedal", "nombre": "Doble pedal de bombo", "zona": "bateria" }
+      ]
+    },
+    {
+      "id": "amplificadores",
+      "nombre": "Amplificadores",
+      "zona": "guitarras",
+      "items": [
+        { "id": "amp-guitarra-combo", "nombre": "Amplificador combo para guitarra eléctrica", "zona": "guitarras" },
+        { "id": "amp-guitarra-cabezal", "nombre": "Cabezal y cabina 4×12 para guitarra", "zona": "guitarras" },
+        { "id": "amp-bajo-rig", "nombre": "Cabezal y cabina para bajo eléctrico", "zona": "bajo" },
+        { "id": "amp-bajo-combo", "nombre": "Amplificador combo para bajo eléctrico", "zona": "bajo" },
+        { "id": "amp-acustica", "nombre": "Amplificador para instrumento acústico", "zona": "guitarras" }
+      ]
+    },
+    {
+      "id": "teclados",
+      "nombre": "Teclados",
+      "zona": "teclados",
+      "items": [
+        { "id": "tec-88", "nombre": "Piano de escenario / workstation de 88 teclas con pedal y base", "zona": "teclados" },
+        { "id": "tec-73", "nombre": "Sintetizador / órgano de escenario de 73 o 61 teclas con base", "zona": "teclados" },
+        { "id": "tec-doble-base", "nombre": "Soporte doble nivel para dos teclados", "zona": "teclados" }
+      ]
+    },
+    {
+      "id": "percusion",
+      "nombre": "Percusión",
+      "zona": "percusion",
+      "items": [
+        { "id": "per-congas", "nombre": "Set de congas (par o trío) con atriles", "zona": "percusion" },
+        { "id": "per-timbales", "nombre": "Set de timbales metálicos con campana y cencerros", "zona": "percusion" },
+        { "id": "per-bongos", "nombre": "Bongós con atril y percusión menor", "zona": "percusion" },
+        { "id": "per-cajon", "nombre": "Cajón acústico o set de percusión híbrida", "zona": "percusion" }
+      ]
+    },
+    {
+      "id": "accesorios",
+      "nombre": "Accesorios",
+      "zona": "accesorios",
+      "items": [
+        { "id": "acc-soportes-gui", "nombre": "Atriles individuales o rack múltiple para guitarras y bajos", "zona": "guitarras" },
+        { "id": "acc-atril-partitura", "nombre": "Atriles de partitura y mesas auxiliares de tarima", "zona": "accesorios" },
+        { "id": "acc-tarima-bat", "nombre": "Tarima modular (riser) para batería o percusión", "zona": "bateria" },
+        { "id": "acc-mesa-dj", "nombre": "Mesa o cabina rígida para equipo de DJ / controladores", "zona": "accesorios" }
+      ]
+    }
+  ],
+  "plantillas": [
+    {
+      "id": "rock-5",
+      "nombre": "Banda rock / pop (5 integrantes)",
+      "resumen": "Batería completa + platillos, 2 amps de guitarra, 1 rig de bajo, 1 teclado con base.",
+      "items": [
+        { "id": "bat-kit-5", "cantidad": 1, "nota": "" },
+        { "id": "bat-platillos", "cantidad": 1, "nota": "" },
+        { "id": "amp-guitarra-combo", "cantidad": 2, "nota": "" },
+        { "id": "amp-bajo-rig", "cantidad": 1, "nota": "" },
+        { "id": "tec-88", "cantidad": 1, "nota": "" },
+        { "id": "acc-soportes-gui", "cantidad": 3, "nota": "" }
+      ]
+    },
+    {
+      "id": "tropical-percusion",
+      "nombre": "Formato bailable / tropical",
+      "resumen": "Batería, set de timbales, congas, bongós, bajo, guitarra y 2 teclados.",
+      "items": [
+        { "id": "bat-kit-5", "cantidad": 1, "nota": "" },
+        { "id": "bat-platillos", "cantidad": 1, "nota": "" },
+        { "id": "per-timbales", "cantidad": 1, "nota": "" },
+        { "id": "per-congas", "cantidad": 1, "nota": "" },
+        { "id": "per-bongos", "cantidad": 1, "nota": "" },
+        { "id": "amp-bajo-rig", "cantidad": 1, "nota": "" },
+        { "id": "amp-guitarra-combo", "cantidad": 1, "nota": "" },
+        { "id": "tec-88", "cantidad": 1, "nota": "" },
+        { "id": "tec-73", "cantidad": 1, "nota": "" }
+      ]
+    },
+    {
+      "id": "festival-rotativo",
+      "nombre": "Festival / cambio rápido entre bandas",
+      "resumen": "Doble batería base, platillos, 2 rigs de bajo, 3 amps de guitarra y teclados en doble base.",
+      "items": [
+        { "id": "bat-kit-5", "cantidad": 2, "nota": "Para changeover rápido" },
+        { "id": "bat-platillos", "cantidad": 2, "nota": "" },
+        { "id": "amp-guitarra-cabezal", "cantidad": 2, "nota": "" },
+        { "id": "amp-guitarra-combo", "cantidad": 1, "nota": "" },
+        { "id": "amp-bajo-rig", "cantidad": 2, "nota": "" },
+        { "id": "tec-88", "cantidad": 1, "nota": "" },
+        { "id": "tec-doble-base", "cantidad": 1, "nota": "" },
+        { "id": "acc-tarima-bat", "cantidad": 2, "nota": "" }
+      ]
+    },
+    {
+      "id": "acustico-teatro",
+      "nombre": "Formato acústico / teatro",
+      "resumen": "Kit compacto, cajón y percusión menor, amp acústico, combo de bajo y piano 88 teclas.",
+      "items": [
+        { "id": "bat-kit-4", "cantidad": 1, "nota": "" },
+        { "id": "per-cajon", "cantidad": 1, "nota": "" },
+        { "id": "amp-acustica", "cantidad": 1, "nota": "" },
+        { "id": "amp-bajo-combo", "cantidad": 1, "nota": "" },
+        { "id": "tec-88", "cantidad": 1, "nota": "" },
+        { "id": "acc-atril-partitura", "cantidad": 2, "nota": "" }
+      ]
+    }
+  ]
+}

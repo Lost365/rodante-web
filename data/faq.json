@@ -1,0 +1,24 @@
+{
+  "preguntas": [
+    {
+      "id": "faq-transporte",
+      "pregunta": "¿El alquiler de backline incluye la entrega y el transporte?",
+      "respuesta": "Sí. En Backline Rodante S.A.S. todos los servicios se cotizan incluyendo la logística de transporte en nuestros vehículos desde la bodega en Medellín hasta el lugar del evento (fase de Load-in) y su posterior recogida (Load-out)."
+    },
+    {
+      "id": "faq-personal",
+      "pregunta": "¿Los equipos vienen con personal de asistencia en escenario?",
+      "respuesta": "Contamos con ambas modalidades. Puedes solicitar únicamente el alquiler y montaje de los equipos, o incluir técnicos de escenario (Roadies / Stage Techs) encargados del armado, line check y apoyo durante los cambios de banda (changeovers)."
+    },
+    {
+      "id": "faq-disponibilidad",
+      "pregunta": "¿Cómo confirmo la disponibilidad de un equipo para una fecha específica?",
+      "respuesta": "La forma más rápida es utilizando el Rider Builder en nuestra web. Al seleccionar los equipos requeridos y presionar \"Enviar solicitud por WhatsApp\", nuestro equipo comercial verifica la disponibilidad en la hoja de producción e indica los pasos para la reserva."
+    },
+    {
+      "id": "faq-colombia",
+      "pregunta": "¿Atienden shows fuera de Medellín y Antioquia?",
+      "respuesta": "Sí, prestamos servicio en todo el territorio colombiano para giras, festivales y eventos privados, coordinando fletes terrestres o aéreos con estuches rígidos (flight cases) norma aviación."
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'">
+  <link rel="canonical" href="https://backlinerodante.com/rider/">
+  <meta property="og:url" content="https://backlinerodante.com/rider/">
+  <title>Rider Builder · Armar mi rider | Backline Rodante</title>
+  <meta name="description" content="Cuéntanos qué toca tu banda y armamos el escenario. Selecciona categorías de backline, fecha y lugar para cotizar por WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:title" content="Rider Builder · Backline Rodante">
+  <meta property="og:description" content="Arma la lista de equipos para tu show, festival o gira en Colombia y envíala por WhatsApp.">
+  <meta property="og:image" content="/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/logo/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header no-print">
+    <div class="container site-header__inner">
+      <a class="brand-mark" href="/#inicio">
+        <img src="/assets/logo/favicon.svg" alt="Backline Rodante logo" class="logo"/>
+        <span class="sr-only"> — volver al inicio</span>
+      </a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="/#soundcheck">Equipo</a></li>
+          <li><a class="site-nav__link" href="/#show">Show</a></li>
+          <li><a class="site-nav__link" href="/#doors">Nosotros</a></li>
+          <li><a class="site-nav__link" href="/#load-out">Contacto</a></li>
+          <li><a class="site-nav__link" href="/#preguntas">Preguntas</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn--ghost btn--compact" href="/">Volver al inicio</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido" class="rider-page container">
+    <div class="print-only print-header">
+      <div>
+        <span class="brand-mark__placeholder"><span class="vinyl-disc" aria-hidden="true"></span><span class="brand-mark__wordmark"><span class="brand-mark__eyebrow">Backline </span><span class="brand-mark__name">RODANTE</span></span></span>
+      </div>
+      <div>
+        <strong>RIDER TÉCNICO DE SOLICITUD</strong><br>
+        <span>Documento informativo. Sujeto a confirmación.</span>
+      </div>
+    </div>
+
+    <header class="act-head no-print">
+      <div class="act-head__bar">
+        <span class="act-tag mono">ACTO 06 / 07 · RIDER BUILDER</span>
+      </div>
+      <h1>ARMAR MI RIDER</h1>
+      <p class="act-head__lead">Cuéntanos qué toca tu banda y armamos el escenario. Todos los ítems muestran estado <strong>Sujeto a confirmación</strong>.</p>
+    </header>
+
+    <noscript>
+      <section class="hud-box" aria-label="Solicitud sin JavaScript">
+        <h2>Cotización directa</h2>
+        <p>El configurador interactivo usa JavaScript en tu navegador para armar la lista en pantalla. Puedes enviarnos tu rider técnico directamente por WhatsApp o correo:</p>
+        <div class="hero-actions">
+          <a class="btn btn--secondary" href="https://wa.me/573187160458?text=Hola%20Backline%20Rodante%2C%20quiero%20cotizar%20backline." target="_blank" rel="noopener noreferrer">Escribir por WhatsApp</a>
+          <a class="btn btn--secondary" href="mailto:backlinerodante@gmail.com?subject=Solicitud%20de%20backline">Escribir a backlinerodante@gmail.com</a>
+        </div>
+      </section>
+    </noscript>
+
+    <div id="rider-app" hidden>
+      <ol class="rider-progress no-print" aria-label="Pasos del Rider Builder">
+        <li class="rider-progress__step mono is-active" data-step-ind="1">1. Plantilla</li>
+        <li class="rider-progress__step mono" data-step-ind="2">2. Equipos</li>
+        <li class="rider-progress__step mono" data-step-ind="3">3. Evento</li>
+        <li class="rider-progress__step mono" data-step-ind="4">4. Contacto</li>
+      </ol>
+
+      <div id="rider-error-summary" class="error-summary no-print" role="alert" aria-live="polite" hidden></div>
+
+      <div class="rider-workspace">
+        <div class="no-print stack-lg">
+          
+          <section class="hud-box" aria-labelledby="paso-1-titulo">
+            <span class="mono text-muted">PASO 01 · PUNTO DE PARTIDA</span>
+            <h2 id="paso-1-titulo" class="h2-compact">Plantilla o en blanco</h2>
+            <div id="rider-templates" class="rider-templates-grid"></div>
+          </section>
+
+          
+          <section class="hud-box" aria-labelledby="paso-2-titulo">
+            <span class="mono text-muted">PASO 02 · CATEGORÍAS GENÉRICAS (SIN MARCAS NI MODELOS)</span>
+            <h2 id="paso-2-titulo" class="h2-compact">Equipos por categoría</h2>
+            <div id="rider-cat-tabs" class="catalog-tabs" role="tablist" aria-label="Categorías de backline"></div>
+            <div id="rider-catalog" class="catalog-grid"></div>
+          </section>
+
+          
+          <section class="hud-box" aria-labelledby="paso-3-titulo">
+            <span class="mono text-muted">PASO 03 · PRODUCCIÓN Y LOGÍSTICA</span>
+            <h2 id="paso-3-titulo" class="h2-compact">Datos del evento</h2>
+            <div class="rider-form-grid">
+              <div class="field">
+                <label class="field__label" for="ev-banda">Nombre de la banda o artista (opcional)</label>
+                <input class="field__input" id="ev-banda" name="banda" type="text" autocomplete="organization">
+              </div>
+
+              <div class="rider-form-grid rider-form-grid--2">
+                <div class="field">
+                  <label class="field__label" for="ev-tipo">Tipo de evento</label>
+                  <select class="field__select" id="ev-tipo" name="tipo">
+                    <option value="Show / concierto">Show / concierto</option>
+                    <option value="Festival">Festival</option>
+                    <option value="Gira nacional">Gira nacional</option>
+                    <option value="Otro evento">Otro evento</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label class="field__label" for="ev-ciudad">Ciudad (obligatorio)</label>
+                  <input class="field__input" id="ev-ciudad" name="ciudad" type="text" autocomplete="address-level2" required aria-describedby="err-ev-ciudad">
+                  <span class="field__error" id="err-ev-ciudad" hidden>Falta este dato para poder cotizar.</span>
+                </div>
+              </div>
+
+              <div class="rider-form-grid rider-form-grid--2">
+                <div class="field">
+                  <label class="field__label" for="ev-recinto">Recinto o lugar (opcional)</label>
+                  <input class="field__input" id="ev-recinto" name="recinto" type="text">
+                </div>
+                <div class="field">
+                  <label class="field__label" for="ev-fecha">Fecha del evento (obligatorio)</label>
+                  <input class="field__input" id="ev-fecha" name="fecha" type="date" required aria-describedby="err-ev-fecha">
+                  <span class="field__error" id="err-ev-fecha" hidden>Falta este dato para poder cotizar.</span>
+                </div>
+              </div>
+
+              <div class="rider-form-grid rider-form-grid--2">
+                <div class="field">
+                  <label class="field__label" for="ev-loadin">Hora estimada de load-in (opcional)</label>
+                  <input class="field__input" id="ev-loadin" name="loadin" type="time">
+                </div>
+                <div class="field">
+                  <label class="field__label" for="ev-servicio">Modalidad de servicio</label>
+                  <select class="field__select" id="ev-servicio" name="servicio">
+                    <option value="Solo alquiler y montaje (incluye transporte)">Solo alquiler y montaje (incluye transporte)</option>
+                    <option value="Alquiler, montaje y técnicos de escenario (Roadies / Stage Techs)">Alquiler, montaje y técnicos de escenario (Roadies / Stage Techs)</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          
+          <section class="hud-box" aria-labelledby="paso-4-titulo">
+            <span class="mono text-muted">PASO 04 · RESPUESTA DIRECTA</span>
+            <h2 id="paso-4-titulo" class="h2-compact">Contacto</h2>
+            <div class="rider-form-grid">
+              <div class="rider-form-grid rider-form-grid--2">
+                <div class="field">
+                  <label class="field__label" for="ct-nombre">Tu nombre (obligatorio)</label>
+                  <input class="field__input" id="ct-nombre" name="nombre" type="text" autocomplete="name" required aria-describedby="err-ct-nombre">
+                  <span class="field__error" id="err-ct-nombre" hidden>Falta este dato para poder cotizar.</span>
+                </div>
+                <div class="field">
+                  <label class="field__label" for="ct-telefono">Teléfono o WhatsApp (obligatorio)</label>
+                  <input class="field__input" id="ct-telefono" name="contacto" type="tel" autocomplete="tel" required aria-describedby="err-ct-telefono">
+                  <span class="field__error" id="err-ct-telefono" hidden>Falta este dato para poder cotizar.</span>
+                </div>
+              </div>
+              <div class="field">
+                <label class="field__label" for="ct-correo">Correo electrónico (opcional)</label>
+                <input class="field__input" id="ct-correo" name="correo" type="email" autocomplete="email">
+              </div>
+              <p class="text-muted">Usamos tus datos solo para responder tu solicitud. Guardamos únicamente tu lista de equipos en este navegador; nunca guardamos tus datos personales.</p>
+            </div>
+          </section>
+        </div>
+
+        
+        <aside class="hud-box rider-summary-panel" aria-labelledby="resumen-titulo">
+          <div class="row-between">
+            <div>
+              <span class="mono text-muted">HOJA DE PRODUCCIÓN</span>
+              <h2 id="resumen-titulo" class="h2-compact">Tu rider</h2>
+            </div>
+            <button class="btn btn--ghost btn--compact no-print" type="button" id="rider-clear">Vaciar lista</button>
+          </div>
+
+          <p class="mono text-lima mt-xs">Sujeto a confirmación</p>
+
+          <p id="rider-empty" class="text-muted mt-sm">Aún no has agregado equipos. Empieza con una plantilla.</p>
+          <ul id="rider-selected" class="rider-selected-list" aria-live="polite"></ul>
+
+          
+          <div id="rider-print-details" class="print-only"></div>
+
+          
+          <div id="stageplot-wrap" class="mt-md">
+            <p class="mono text-muted mb-sm">PLANO ESQUEMÁTICO DE ESCENARIO (STAGE PLOT)</p>
+            <svg class="stageplot-svg" viewBox="0 0 480 260" role="img" aria-labelledby="stageplot-title stageplot-desc">
+              <title id="stageplot-title">Plano esquemático de escenario por zonas genéricas</title>
+              <desc id="stageplot-desc">Cinco zonas genéricas del escenario: batería, bajo, guitarras, teclados y percusión.</desc>
+              <rect x="8" y="8" width="464" height="244" fill="none" stroke="#2A2A2A" stroke-width="1"/>
+              <text x="240" y="242" text-anchor="middle" class="stageplot-label">FRENTE DE TARIMA · PÚBLICO</text>
+
+              <g class="stageplot-zone-group" data-zone="bateria">
+                <rect class="stageplot-zone" x="175" y="24" width="130" height="72"/>
+                <text x="240" y="64" text-anchor="middle" class="stageplot-label">BATERÍA</text>
+              </g>
+              <g class="stageplot-zone-group" data-zone="bajo">
+                <rect class="stageplot-zone" x="28" y="34" width="118" height="76"/>
+                <text x="87" y="76" text-anchor="middle" class="stageplot-label">BAJO</text>
+              </g>
+              <g class="stageplot-zone-group" data-zone="percusion">
+                <rect class="stageplot-zone" x="334" y="34" width="118" height="76"/>
+                <text x="393" y="76" text-anchor="middle" class="stageplot-label">PERCUSIÓN</text>
+              </g>
+              <g class="stageplot-zone-group" data-zone="guitarras">
+                <rect class="stageplot-zone" x="28" y="132" width="190" height="76"/>
+                <text x="123" y="174" text-anchor="middle" class="stageplot-label">GUITARRAS</text>
+              </g>
+              <g class="stageplot-zone-group" data-zone="teclados">
+                <rect class="stageplot-zone" x="262" y="132" width="190" height="76"/>
+                <text x="357" y="174" text-anchor="middle" class="stageplot-label">TECLADOS</text>
+              </g>
+            </svg>
+          </div>
+
+          <div class="hero-actions no-print stack-sm mt-md">
+            <button class="btn btn--primary" type="button" id="rider-send-wa">Enviar solicitud por WhatsApp</button>
+            <button class="btn btn--secondary btn--compact" type="button" id="rider-copy" hidden>Copiar resumen</button>
+            <a class="btn btn--ghost btn--compact" id="rider-mailto" href="mailto:backlinerodante@gmail.com">Enviar por correo</a>
+            <button class="btn btn--ghost btn--compact" type="button" id="rider-print">Guardar como PDF</button>
+          </div>
+
+          <div class="print-only print-footer">
+            <p>Backline Rodante S.A.S. · NIT 901.565.325-1 · Carrera 89 #43-25, Medellín, Antioquia · WhatsApp +57 318 716 0458 · backlinerodante@gmail.com</p>
+            <p><strong>Documento informativo. Sujeto a confirmación.</strong></p>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <div id="rider-toast" class="toast" role="status" aria-live="polite" hidden></div>
+  </main>
+
+  <footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__grid">
+      <div><span class="brand-mark__placeholder"><span class="vinyl-disc" aria-hidden="true"></span><span class="brand-mark__wordmark"><span class="brand-mark__eyebrow">Backline </span><span class="brand-mark__name">RODANTE</span></span></span><p class="text-muted mt-sm">Backline Rodante S.A.S. · NIT 901.565.325-1 · Medellín</p><p class="text-muted">Carrera 89 #43-25, Medellín, Antioquia</p></div>
+      <div><p class="mono text-lima mb-sm">CONTACTO DIRECTO</p><p><a href="https://wa.me/573187160458?text=Hola%20Backline%20Rodante%2C%20quiero%20cotizar%20backline." target="_blank" rel="noopener noreferrer">WhatsApp +57 318 716 0458</a></p><p><a href="mailto:backlinerodante@gmail.com">backlinerodante@gmail.com</a></p><p><a href="tel:+576042528156">+57 (604) 252 8156</a> (fijo, no WhatsApp)</p></div>
+      <div><p class="mono text-lima mb-sm">HORARIOS Y REDES</p><p class="text-muted">Bodega: lunes a viernes, 7:00 a. m. a 6:00 p. m.</p><p><a href="https://instagram.com/rodantebacklineyrf" target="_blank" rel="noopener noreferrer">Instagram @rodantebacklineyrf</a></p><p><a href="/privacidad/">Política de privacidad</a></p></div>
+    </div>
+    <div class="site-footer__meta"><span>Backline Rodante S.A.S. · NIT 901.565.325-1 · Medellín</span><div class="site-footer__links"><a href="/rider/">Armar mi rider</a><a href="/privacidad/">Privacidad</a><a href="/#preguntas">Preguntas frecuentes</a></div></div>
+  </div>
+</footer>
+  
+
+  <script type="module" src="/assets/js/rider/ui.js"></script>
+</body>
+</html>

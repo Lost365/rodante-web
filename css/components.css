@@ -1,0 +1,565 @@
+/* ==========================================================================
+   Componentes reutilizables (esquinas cortadas, logo, botones, tarjetas, FAQ)
+   ========================================================================== */
+
+/* Logo oficial o marcador de posición [COMPLETAR logo oficial] */
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+  min-height: 24px;
+  padding: 0.5rem 0.75rem 0.5rem 0;
+  text-decoration: none;
+  color: var(--blanco);
+}
+
+.brand-mark__img {
+  height: 32px;
+  width: auto;
+  display: block;
+}
+
+.brand-mark__placeholder {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.brand-mark__wordmark {
+  display: inline-flex;
+  flex-direction: column;
+  line-height: 0.92;
+}
+
+.brand-mark__eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.625rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--lima);
+}
+
+.brand-mark__name {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--blanco);
+}
+
+/* M5: Disco de vinilo decorativo recurrente */
+.vinyl-disc {
+  --vinyl-size: 28px;
+  width: var(--vinyl-size);
+  height: var(--vinyl-size);
+  flex-shrink: 0;
+  border-radius: 50%;
+  border: 3px solid var(--lima);
+  background:
+    radial-gradient(circle, var(--lima) 0 14%, transparent 15% 32%, var(--lima) 33% 37%, transparent 38% 58%, rgba(231, 236, 23, 0.35) 59% 62%, transparent 63%);
+  transform: rotate(calc(var(--vinyl-angle, 0deg)));
+  will-change: auto;
+}
+
+.vinyl-disc--lg {
+  --vinyl-size: 44px;
+  border-width: 4px;
+}
+
+/* Botones con esquina cortada (foco nunca recortado por clip-path) */
+.btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 48px;
+  min-width: 44px;
+  padding: 0.75rem 1.5rem;
+  border: 0;
+  background: transparent;
+  text-decoration: none;
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  cursor: pointer;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  clip-path: polygon(
+    0 0,
+    calc(100% - var(--chamfer)) 0,
+    100% var(--chamfer),
+    100% 100%,
+    var(--chamfer) 100%,
+    0 calc(100% - var(--chamfer))
+  );
+  transition: background-color var(--t-micro) var(--ease-out), transform var(--t-micro) var(--ease-out);
+}
+
+.btn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(115deg, transparent 30%, rgba(255, 255, 255, 0.32) 50%, transparent 70%);
+  transform: translateX(-120%);
+  transition: transform 420ms var(--ease-out);
+  clip-path: polygon(
+    0 0,
+    calc(100% - var(--chamfer)) 0,
+    100% var(--chamfer),
+    100% 100%,
+    var(--chamfer) 100%,
+    0 calc(100% - var(--chamfer))
+  );
+}
+
+.btn:hover::after,
+.btn:focus-visible::after {
+  transform: translateX(120%);
+}
+
+.btn--primary {
+  color: var(--negro);
+}
+
+.btn--primary::before {
+  background-color: var(--lima);
+}
+
+.btn--primary:hover {
+  color: var(--negro);
+}
+
+.btn--primary:hover::before {
+  background-color: #f4f83d;
+}
+
+.btn--secondary {
+  color: var(--blanco);
+  border: 1px solid rgba(255, 255, 255, 0.72);
+}
+
+.btn--secondary::before {
+  background-color: rgba(20, 20, 20, 0.85);
+  clip-path: none;
+}
+
+.btn--secondary:hover {
+  color: var(--lima);
+  border-color: var(--lima);
+}
+
+.btn--compact {
+  min-height: 44px;
+  padding: 0.5rem 1rem;
+  font-size: 0.9375rem;
+}
+
+.header-actions__cta,
+.header-actions__motion {
+  display: none;
+}
+
+.btn--ghost {
+  color: var(--gris);
+  border: 1px solid var(--linea);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+}
+
+.btn--ghost::before {
+  background-color: var(--superficie);
+  clip-path: none;
+}
+
+.btn--ghost:hover,
+.btn--ghost[aria-pressed="true"] {
+  color: var(--lima);
+  border-color: var(--lima);
+}
+
+.btn:disabled,
+.btn[aria-disabled="true"] {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Cabecera estándar de Acto (D4 + M2 VU + M8 afinación) */
+.act-head {
+  display: grid;
+  gap: 0.75rem;
+  margin-bottom: clamp(2rem, 4.5vw, 3.5rem);
+}
+
+.act-head__bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.875rem;
+}
+
+.act-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+  color: var(--lima);
+  padding: 0.25rem 0.625rem;
+  border: 1px solid var(--linea);
+  background-color: var(--superficie);
+}
+
+.act-head__lead {
+  color: var(--gris);
+  font-size: clamp(1.0625rem, 1.8vw, 1.375rem);
+  max-width: 58ch;
+}
+
+/* M2: Medidor VU decorativo (solo CSS + IntersectionObserver) */
+.vu-meter {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 16px;
+}
+
+.vu-meter span {
+  display: block;
+  width: 3px;
+  height: 100%;
+  background-color: var(--lima);
+  transform-origin: bottom center;
+  transform: scaleY(0.28);
+  transition: transform 360ms var(--ease-out);
+}
+
+.vu-meter span:nth-child(2) {
+  transition-delay: 60ms;
+}
+
+.vu-meter span:nth-child(3) {
+  transition-delay: 120ms;
+}
+
+.vu-meter span:nth-child(4) {
+  transition-delay: 180ms;
+}
+
+.is-inview .vu-meter span:nth-child(1) { transform: scaleY(0.55); }
+.is-inview .vu-meter span:nth-child(2) { transform: scaleY(0.95); }
+.is-inview .vu-meter span:nth-child(3) { transform: scaleY(0.75); }
+.is-inview .vu-meter span:nth-child(4) { transform: scaleY(0.42); }
+
+/* M9: Foto-marco con esquina cortada y filete de 1 px */
+.photo-frame {
+  position: relative;
+  margin: 0;
+  padding: 1px;
+  background-color: var(--linea);
+  clip-path: polygon(
+    0 0,
+    calc(100% - var(--chamfer)) 0,
+    100% var(--chamfer),
+    100% 100%,
+    var(--chamfer) 100%,
+    0 calc(100% - var(--chamfer))
+  );
+  width: fit-content;
+  max-width: 100%;
+}
+
+.photo-frame__inner {
+  position: relative;
+  background-color: var(--superficie);
+  clip-path: polygon(
+    0 0,
+    calc(100% - var(--chamfer)) 0,
+    100% var(--chamfer),
+    100% 100%,
+    var(--chamfer) 100%,
+    0 calc(100% - var(--chamfer))
+  );
+  overflow: hidden;
+}
+
+.photo-frame__img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+}
+
+.photo-frame__hud {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.625rem 0.875rem;
+  border-top: 1px solid var(--linea);
+  background-color: var(--superficie);
+  color: var(--gris);
+}
+
+.photo-frame__hud strong {
+  color: var(--lima);
+  font-weight: 500;
+}
+
+/* Marcas de registro en esquinas */
+.hud-box {
+  position: relative;
+  background-color: var(--superficie);
+  border: 1px solid var(--linea);
+  padding: clamp(1.25rem, 3vw, 2rem);
+}
+
+.hud-box::before,
+.hud-box::after {
+  content: "";
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  pointer-events: none;
+}
+
+.hud-box::before {
+  top: -1px;
+  left: -1px;
+  border-top: 2px solid var(--lima);
+  border-left: 2px solid var(--lima);
+}
+
+.hud-box::after {
+  right: -1px;
+  bottom: -1px;
+  border-right: 2px solid var(--lima);
+  border-bottom: 2px solid var(--lima);
+}
+
+/* Cinta gaffer separadora sutil entre bloques técnicos */
+.gaffer-stripe {
+  height: 4px;
+  width: 72px;
+  background: repeating-linear-gradient(
+    -45deg,
+    var(--lima),
+    var(--lima) 8px,
+    var(--negro) 8px,
+    var(--negro) 16px
+  );
+}
+
+/* Acordeón FAQ nativo <details>/<summary> */
+.faq-list {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.faq-item {
+  border: 1px solid var(--linea);
+  background-color: var(--superficie);
+}
+
+.faq-item[open] {
+  border-color: var(--lima);
+}
+
+.faq-item__q {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.125rem 1.25rem;
+  min-height: 52px;
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+}
+
+.faq-item__q::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item__icon {
+  flex-shrink: 0;
+  color: var(--lima);
+  transition: transform var(--t-micro) var(--ease-out);
+}
+
+.faq-item[open] .faq-item__icon {
+  transform: rotate(45deg);
+}
+
+.faq-item__a {
+  padding: 0 1.25rem 1.25rem;
+  color: var(--gris);
+  border-top: 1px solid var(--linea);
+  padding-top: 1rem;
+}
+
+/* Campos de formulario accesibles */
+.field {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.field__label {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--blanco);
+}
+
+.field__input,
+.field__select,
+.field__textarea {
+  width: 100%;
+  min-height: 46px;
+  padding: 0.625rem 0.875rem;
+  background-color: var(--negro);
+  border: 1px solid var(--linea);
+  color: var(--blanco);
+}
+
+.field__input:focus-visible,
+.field__select:focus-visible,
+.field__textarea:focus-visible {
+  border-color: var(--lima);
+}
+
+.field__input[aria-invalid="true"],
+.field__select[aria-invalid="true"] {
+  border-color: var(--alerta);
+}
+
+.field__error {
+  color: var(--alerta);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+/* Chips y control de cantidad 1-99 */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--linea);
+  background-color: var(--superficie);
+  color: var(--blanco);
+  cursor: pointer;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.chip:hover,
+.chip[aria-pressed="true"],
+.chip[aria-selected="true"] {
+  border-color: var(--lima);
+  color: var(--lima);
+}
+
+.qty-control {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--linea);
+  background-color: var(--negro);
+}
+
+.qty-control__btn {
+  min-width: 44px;
+  min-height: 44px;
+  background: var(--superficie);
+  border: 0;
+  color: var(--blanco);
+  cursor: pointer;
+  font-family: var(--font-mono);
+  font-size: 1rem;
+}
+
+.qty-control__btn:hover {
+  color: var(--lima);
+}
+
+.qty-control__val {
+  min-width: 2.75rem;
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+}
+
+/* Toast accesible */
+.toast {
+  position: fixed;
+  right: 1rem;
+  bottom: 5.5rem;
+  z-index: 300;
+  max-width: min(92vw, 400px);
+  padding: 0.875rem 1.25rem;
+  background-color: var(--superficie-elevada);
+  border: 1px solid var(--lima);
+  color: var(--blanco);
+}
+
+@media (min-width: 768px) {
+  .toast {
+    bottom: 1.5rem;
+  }
+}
+
+/* Modo de revisión (?dev=1 en dist-dev/) */
+.dev-banner {
+  position: fixed;
+  bottom: 4.75rem;
+  left: 1rem;
+  z-index: 250;
+  padding: 0.5rem 0.875rem;
+  background-color: var(--lima);
+  color: var(--negro);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.dev-badge {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 4;
+  padding: 0.3rem 0.6rem;
+  background-color: var(--lima);
+  color: var(--negro);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.dev-placeholder {
+  background-color: var(--lima);
+  color: var(--negro);
+  padding: 0.125rem 0.375rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+}

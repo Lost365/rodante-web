@@ -1,0 +1,163 @@
+{
+  "fotos": [
+    {
+      "id": "foto-01",
+      "archivo": "assets/img/foto-01.webp",
+      "archivoMovil": "assets/img/foto-01-480.webp",
+      "alt": "Bombo marcado con el logo Rodante, timbales metálicos, platillo y micrófonos en tarima al aire libre bajo luces violeta y azul.",
+      "acto": "portada",
+      "publicar": true,
+      "personas": false,
+      "recorte": { "left": 0, "top": 0, "width": 755, "height": 850 },
+      "ancho": 755,
+      "alto": 850,
+      "nota": "Portada Acto 1. Recortada para retirar controles de carrusel y borde derecho; logo legible."
+    },
+    {
+      "id": "foto-09",
+      "archivo": "assets/img/foto-09.webp",
+      "archivoMovil": "assets/img/foto-09-480.webp",
+      "alt": "Fotografía en blanco y negro de pedalera de efectos en primer plano y guitarras eléctricas sobre soportes en el escenario.",
+      "acto": "soundcheck",
+      "publicar": true,
+      "personas": false,
+      "recorte": { "left": 0, "top": 0, "width": 871, "height": 625 },
+      "ancho": 871,
+      "alto": 625,
+      "nota": "Acto 3 Soundcheck. Recorte inferior para retirar punto de carrusel."
+    },
+    {
+      "id": "foto-13",
+      "archivo": "assets/img/foto-13.webp",
+      "archivoMovil": "assets/img/foto-13-480.webp",
+      "alt": "Teclado de escenario marcado con el logo Rodante instalado al aire libre en un patio de evento.",
+      "acto": "show",
+      "publicar": true,
+      "personas": false,
+      "recorte": { "left": 0, "top": 442, "width": 735, "height": 384 },
+      "ancho": 735,
+      "alto": 384,
+      "nota": "Acto 5 Show (y muestra de teclado marcado). Recortada a la mitad inferior para eliminar publicidad del fondo."
+    },
+    {
+      "id": "foto-10",
+      "archivo": "assets/revision/foto-10.webp",
+      "alt": "Batería completa con bombo marcado con el logo Rodante, platillos y estuches rígidos en tarima.",
+      "acto": "soundcheck",
+      "publicar": false,
+      "personas": false,
+      "recorte": null,
+      "ancho": 915,
+      "alto": 661,
+      "nota": "Sin recorte limpio >= 600 px sin logos/marcas de terceros en el fondo (regla 9.3). Pendiente foto original."
+    },
+    {
+      "id": "foto-08",
+      "archivo": "assets/revision/foto-08.webp",
+      "alt": "Escenario en prueba de luces y pantalla LED con instrumentos montados al fondo.",
+      "acto": "soundcheck",
+      "publicar": false,
+      "personas": false,
+      "recorte": null,
+      "ancho": 827,
+      "alto": 729,
+      "nota": "Pendiente de autorización de marca visible en pantalla."
+    },
+    {
+      "id": "foto-02",
+      "archivo": "assets/revision/foto-02.webp",
+      "alt": "Escenario amplio con estructura curva iluminada en azul, batería, teclado y sección de cuerdas.",
+      "acto": "show",
+      "publicar": false,
+      "personas": true,
+      "recorte": null,
+      "ancho": 880,
+      "alto": 520,
+      "nota": "Pendiente de autorización de evento y personas en escena."
+    },
+    {
+      "id": "foto-03",
+      "archivo": "assets/revision/foto-03.webp",
+      "alt": "Batería con logo Rodante en tarima elevada frente a pantalla LED roja con músicos en presentación.",
+      "acto": "show",
+      "publicar": false,
+      "personas": true,
+      "recorte": null,
+      "ancho": 609,
+      "alto": 873,
+      "nota": "Personas reconocibles: requiere permiso de imagen."
+    },
+    {
+      "id": "foto-04",
+      "archivo": "assets/revision/foto-04.webp",
+      "alt": "Concierto nocturno con iluminación violeta, pantallas laterales y banda sobre el escenario.",
+      "acto": "show",
+      "publicar": false,
+      "personas": true,
+      "recorte": null,
+      "ancho": 879,
+      "alto": 565,
+      "nota": "Pendiente de autorización de evento e imagen."
+    },
+    {
+      "id": "foto-05",
+      "archivo": "assets/revision/foto-05.webp",
+      "alt": "Escenario de concierto multitudinario de noche con iluminación cálida y público frente a tarima.",
+      "acto": "show",
+      "publicar": false,
+      "personas": true,
+      "recorte": null,
+      "ancho": 838,
+      "alto": 481,
+      "nota": "Pendiente de autorización de evento e imagen."
+    },
+    {
+      "id": "foto-06",
+      "archivo": "assets/revision/foto-06.webp",
+      "alt": "Escenario panorámico nocturno con luces azules, efectos de chispas frías y músicos en tarima.",
+      "acto": "show",
+      "publicar": false,
+      "personas": true,
+      "recorte": null,
+      "ancho": 864,
+      "alto": 433,
+      "nota": "Pendiente de autorización de evento e imagen."
+    },
+    {
+      "id": "foto-07",
+      "archivo": "assets/revision/foto-07.webp",
+      "alt": "Vista general nocturna del montaje de escenario en recinto amplio con técnicos en pista.",
+      "acto": "show",
+      "publicar": false,
+      "personas": true,
+      "recorte": null,
+      "ancho": 872,
+      "alto": 790,
+      "nota": "Pendiente de autorización por publicidad en gradas."
+    },
+    {
+      "id": "foto-11",
+      "archivo": "assets/revision/foto-11.webp",
+      "alt": "Baterista tocando en escenario con bombo marcado con el logo Rodante bajo luces de espectáculo.",
+      "acto": "show",
+      "publicar": false,
+      "personas": true,
+      "recorte": null,
+      "ancho": 915,
+      "alto": 690,
+      "nota": "Persona reconocible: requiere permiso de imagen."
+    },
+    {
+      "id": "foto-12",
+      "archivo": "assets/revision/foto-12.webp",
+      "alt": "Fotografía en blanco y negro de banda en tarima con bajista en primer plano y bombo con logo Rodante.",
+      "acto": "show",
+      "publicar": false,
+      "personas": true,
+      "recorte": null,
+      "ancho": 905,
+      "alto": 770,
+      "nota": "Personas reconocibles: requiere permiso de imagen."
+    }
+  ]
+}

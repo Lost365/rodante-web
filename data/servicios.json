@@ -1,0 +1,35 @@
+{
+  "franjaCondiciones": "El transporte se cotiza incluido; se puede pedir solo alquiler y montaje o sumar técnicos de escenario.",
+  "servicios": [
+    {
+      "id": "alquiler-show",
+      "numero": "01",
+      "titulo": "Alquiler de backline por show o evento",
+      "descripcion": "Suministro puntual de instrumentos y amplificación según el rider técnico de la banda."
+    },
+    {
+      "id": "festivales-recintos",
+      "numero": "02",
+      "titulo": "Paquetes para festivales y recintos",
+      "descripcion": "Soluciones multiescenario para cambios rápidos entre bandas (changeovers), con backline estándar duplicado o rotativo."
+    },
+    {
+      "id": "giras-nacionales",
+      "numero": "03",
+      "titulo": "Backline para giras nacionales",
+      "descripcion": "Acompañamiento logístico completo en ruta para artistas que recorren varias ciudades de Colombia."
+    },
+    {
+      "id": "transporte-montaje",
+      "numero": "04",
+      "titulo": "Transporte logístico y montaje",
+      "descripcion": "Traslado seguro en estuches rígidos (flight cases) e instalación por parte de personal de escenario."
+    },
+    {
+      "id": "soporte-sitio",
+      "numero": "05",
+      "titulo": "Soporte técnico en sitio (Roadies y Stage Techs)",
+      "descripcion": "Personal calificado durante line check, soundcheck y show para resolver contingencias en tiempo real."
+    }
+  ]
+}

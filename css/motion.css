@@ -1,0 +1,164 @@
+/* ==========================================================================
+   Sistema de movimiento ("El show es una señal")
+   Solo anima transform, opacity y clip-path · Respeta prefers-reduced-motion
+   ========================================================================== */
+
+/* M8: Afinación de etiqueta ACTO 0X / 07 */
+.act-tag {
+  letter-spacing: 0.2em;
+  transition: letter-spacing var(--t-block) var(--ease-out), opacity var(--t-reveal) var(--ease-out);
+}
+
+.is-inview .act-tag {
+  letter-spacing: 0.08em;
+}
+
+/* M6: Revelado "cinta gaffer" en titulares */
+.gaffer-reveal {
+  position: relative;
+  display: inline-block;
+}
+
+.js-motion .gaffer-reveal {
+  clip-path: inset(0 100% 0 0);
+  transition: clip-path var(--t-block) var(--ease-out);
+}
+
+.js-motion .is-inview .gaffer-reveal {
+  clip-path: inset(0 0 0 0);
+}
+
+/* Revelado escalonado (máximo 8 elementos, 60 ms por paso) */
+.js-motion [data-reveal] {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 220ms var(--ease-out), transform 480ms var(--ease-out);
+}
+
+.js-motion .is-inview [data-reveal] {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.js-motion [data-reveal="1"] { transition-delay: 60ms; }
+.js-motion [data-reveal="2"] { transition-delay: 120ms; }
+.js-motion [data-reveal="3"] { transition-delay: 180ms; }
+.js-motion [data-reveal="4"] { transition-delay: 240ms; }
+.js-motion [data-reveal="5"] { transition-delay: 300ms; }
+.js-motion [data-reveal="6"] { transition-delay: 360ms; }
+.js-motion [data-reveal="7"] { transition-delay: 420ms; }
+.js-motion [data-reveal="8"] { transition-delay: 480ms; }
+
+/* M7: Broche de flight case (microinteracción de cierre 200 ms) */
+.is-latching {
+  animation: flight-latch 200ms var(--ease-out) forwards;
+}
+
+@keyframes flight-latch {
+  0% { transform: scale(1); }
+  45% { transform: scale(0.95); }
+  100% { transform: scale(1); }
+}
+
+/* M4: Haces de luz ambientales CSS (suaves, sin parpadeo) */
+.js-motion .beam--violet {
+  animation: beam-drift-a 18s var(--ease-io) infinite alternate;
+}
+
+.js-motion .beam--blue {
+  animation: beam-drift-b 22s var(--ease-io) infinite alternate;
+}
+
+@keyframes beam-drift-a {
+  from { transform: translate3d(-2%, 0, 0) scale(1); }
+  to { transform: translate3d(3%, 2%, 0) scale(1.06); }
+}
+
+@keyframes beam-drift-b {
+  from { transform: translate3d(2%, 1%, 0) scale(1); }
+  to { transform: translate3d(-3%, -2%, 0) scale(1.05); }
+}
+
+/* M9: Paralaje sutil en foto-marco (solo puntero fino, <= 12 px) */
+@media (pointer: fine) {
+  .photo-frame[data-parallax] {
+    transform: translate3d(var(--px, 0px), var(--py, 0px), 0);
+    transition: transform 240ms var(--ease-out);
+  }
+}
+
+/* View Transitions API cuando el navegador lo soporta */
+@supports (view-transition-name: none) {
+  @view-transition {
+    navigation: auto;
+  }
+}
+
+/* Modo pausado manual ("Pausar animaciones") y prefers-reduced-motion */
+.motion-paused .beam--violet,
+.motion-paused .beam--blue,
+.motion-paused .is-latching {
+  animation: none !important;
+}
+
+.motion-paused .gaffer-reveal,
+.motion-paused [data-reveal],
+.motion-paused .act-tag,
+.motion-paused .vu-meter span,
+.motion-paused .vinyl-disc,
+.motion-paused .photo-frame[data-parallax] {
+  transition: opacity 150ms linear !important;
+  transform: none !important;
+  clip-path: none !important;
+  opacity: 1 !important;
+  letter-spacing: 0.08em !important;
+}
+
+.motion-paused .signal-rail__bar {
+  transform: scaleX(1) !important;
+}
+
+.no-view-transitions::view-transition-group(*),
+.no-view-transitions::view-transition-old(*),
+.no-view-transitions::view-transition-new(*),
+.motion-paused::view-transition-group(*),
+.motion-paused::view-transition-old(*),
+.motion-paused::view-transition-new(*) {
+  animation: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+
+  .beam--violet,
+  .beam--blue,
+  .is-latching {
+    animation: none !important;
+  }
+
+  .gaffer-reveal,
+  [data-reveal],
+  .act-tag,
+  .vu-meter span,
+  .vinyl-disc,
+  .btn::after,
+  .photo-frame[data-parallax] {
+    transition: opacity 150ms linear !important;
+    transform: none !important;
+    clip-path: none !important;
+    opacity: 1 !important;
+    letter-spacing: 0.08em !important;
+  }
+
+  .signal-rail__bar {
+    transform: scaleX(1) !important;
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "razonSocial": "Backline Rodante S.A.S.",
+  "nombreComercial": "Backline Rodante",
+  "nit": "901.565.325-1",
+  "ciudad": "Medellín, Antioquia, Colombia",
+  "direccion": "Carrera 89 #43-25, Medellín, Antioquia",
+  "telefonoFijo": "+57 (604) 252 8156",
+  "telefonoFijoHref": "tel:+576042528156",
+  "telefonoFijoNota": "Solo línea fija, no apto para WhatsApp",
+  "whatsappNumero": "+57 318 716 0458",
+  "whatsappBase": "https://wa.me/573187160458?text=",
+  "whatsappMensajeInicial": "Hola Backline Rodante, quiero cotizar backline.",
+  "correo": "backlinerodante@gmail.com",
+  "instagram": "@rodantebacklineyrf",
+  "instagramUrl": "https://instagram.com/rodantebacklineyrf",
+  "ciiu": "9008 · Otras actividades de espectáculos en vivo N.C.P.",
+  "fundacion": 2015,
+  "horarioBodega": "lunes a viernes, 7:00 a. m. a 6:00 p. m.",
+  "operacionEventos": "24 horas, 7 días a la semana, según el cronograma de cada producción (load-in, soundcheck y show).",
+  "emergenciaTarima": "Contacto de emergencia en tarima por el WhatsApp comercial asignado al jefe de escenario de turno.",
+  "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Carrera+89+%2343-25+Medell%C3%ADn",
+  "dominio": "https://backlinerodante.com",
+  "cobertura": {
+    "valleAburra": "Despacho directo desde la bodega hacia recintos, hoteles, teatros y plazas de eventos. Incluye cargue, transporte en vehículo cerrado y descargue en la zona de load-in.",
+    "todoColombia": "Cobertura para giras y festivales en Bogotá, Cali, Eje Cafetero, Costa Caribe y Santanderes. Se liquida según kilometraje, logística de flete especializado en flight cases, tiempos de montaje y viáticos del personal técnico."
+  },
+  "titular": "TODO LISTO ANTES DE QUE SUBA LA BANDA",
+  "subtitulo": "Backline en Medellín para shows, festivales y giras en todo Colombia. Equipo propio, revisado y marcado con nuestro logo.",
+  "frasesApoyo": [
+    "El escenario que te espera.",
+    "Backline que rueda hasta tu show.",
+    "Cuéntanos qué toca tu banda y armamos el escenario."
+  ],
+  "tiraDatos": "Medellín · Desde 2015 · Todo Colombia",
+  "historiaEnUnaLinea": "Desde 2015, equipo propio, revisado y marcado con nuestro logo, listo para sonar en todo Colombia.",
+  "historiaOficial": [
+    "Backline Rodante S.A.S. nació en Medellín en 2015 a partir de la visión de un equipo de técnicos de escenario y músicos del circuito en vivo de Antioquia. Al identificar que las producciones locales y las giras nacionales padecían constantemente por equipos descalibrados, entregas tardías o desajustes frente a las exigencias de los riders técnicos, la compañía se estructuró para ofrecer una solución integral: instrumentos de alta gama (DW, Fender, Ampeg, Nord, Yamaha), transporte logístico especializado en flight cases rígidos y un equipo técnico capacitado para el montaje y el soporte en tarima.",
+    "Durante más de una década de operación continua, la marca pasó de atender bares y teatros del Valle de Aburrá a convertirse en la columna vertebral de montajes para festivales masivos, centros de eventos, coliseos y giras de artistas nacionales e internacionales en todo el territorio colombiano. Su sello distintivo es el logo oficial marcado directamente en los bombos de las baterías, teclados y racks, como garantía de equipo propio, revisado y listo para sonar."
+  ],
+  "video": {
+    "publicar": true,
+    "archivo": "assets/video/video-equipo.mp4",
+    "poster": "assets/video/video-equipo-poster.jpg",
+    "ancho": 360,
+    "alto": 640,
+    "lema": "Contamos con un equipo de trabajo que da siempre lo mejor para que tus eventos sean impecables.",
+    "notaPermiso": "permiso de imagen pendiente"
+  },
+  "pieOficial": "Backline Rodante S.A.S. · NIT 901.565.325-1 · Medellín",
+  "ui": {
+    "btnPrincipal": "Armar mi rider",
+    "btnWhatsapp": "Escribir por WhatsApp",
+    "btnAgregar": "Agregar al rider",
+    "btnEnviar": "Enviar solicitud por WhatsApp",
+    "listaVacia": "Aún no has agregado equipos. Empieza con una plantilla.",
+    "exito": "Listo. Abrimos WhatsApp con tu solicitud.",
+    "errorCampo": "Falta este dato para poder cotizar.",
+    "disponibilidad": "Sujeto a confirmación",
+    "avisoDatos": "Usamos tus datos solo para responder tu solicitud.",
+    "pie": "Backline Rodante S.A.S. · NIT 901.565.325-1 · Medellín"
+  }
+}
